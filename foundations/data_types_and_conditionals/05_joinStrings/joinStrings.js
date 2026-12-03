@@ -9,8 +9,15 @@
 
 // Add your code right below, good luck!
 
+const firstName = "Elias" 
+const lastName = "Arlington"
+const thisYear = 2026
+const birthYear = 1996
+const fullName = firstName + " " + lastName
+const age = 30
+const greeting = "Hello! My name is " + fullName + " and I am " + age + " years old."
 
-
+console.log(greeting)
 
 
 // Do not change this
