@@ -12,7 +12,6 @@ const sumAll = function(num1, num2) {
             finalArray.push(i);
         }
         
-        console.log(finalArray)
         const result = finalArray.reduce((total, num) => {
             return total + num;
             }, 0)
